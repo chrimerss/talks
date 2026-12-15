@@ -242,6 +242,8 @@
   }
   .badge.draft { background: var(--draft-bg); color: var(--draft-ink); }
   .badge.final { background: var(--final-bg); color: var(--final-ink); }
+  .badge.series { padding: 2px 8px; border: 1px solid var(--gold-ink); background: transparent; color: var(--gold-ink); }
+  .badge.series + .badge { margin-left: 6px; }
   footer { margin-top: 28px; color: var(--muted); font-size: 14px; text-align: center; }
 
   /* Cards drift in from the bank as they come into view. */
@@ -298,6 +300,15 @@
   // needed when it says more than the year. Set status to 'final' once a talk
   // is done; anything else shows as a draft.
   const TALKS = [
+    {
+      path: 'googlex2026/',
+      title: 'When AI Meets Flood Simulation',
+      subtitle: 'Opportunities and Challenges',
+      venue: 'GoogleX 2026',
+      series: 'Modeling Series',
+      year: 2026,
+      status: 'draft',
+    },
     {
       path: 'flood-ed/',
       title: 'Floods and Emergency Department Visits in California, 2014–2023',
@@ -452,6 +463,7 @@
     a.href = t.path
     const top = el('div', 'top')
     if (t.date) top.appendChild(el('span', 'date', t.date))
+    if (t.series) top.appendChild(el('span', 'badge series', t.series))
     top.appendChild(el('span', `badge ${draft ? 'draft' : 'final'}`, draft ? 'Draft' : 'Final'))
     a.append(top, el('h3', '', t.title))
     if (t.subtitle) a.appendChild(el('p', 'subtitle', t.subtitle))

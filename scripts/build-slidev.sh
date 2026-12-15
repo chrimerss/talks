@@ -28,7 +28,7 @@ dest="$repo/$2"
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
-rsync -a --exclude node_modules --exclude dist --exclude '/*.html' --exclude '/*.pdf' "$src/" "$work/"
+rsync -a --exclude node_modules --exclude dist --exclude '/*.html' --exclude '/*.pdf' --exclude '/*.mp4' --exclude '_to_delete' "$src/" "$work/"
 ln -s "$src/node_modules" "$work/node_modules"
 cat > "$work/vite.config.ts" <<'EOF'
 import { defineConfig } from 'vite'

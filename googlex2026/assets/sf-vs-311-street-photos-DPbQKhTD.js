@@ -1,0 +1,1 @@
+var e=new URL(`sf-vs-311-street-photos-BQaHWyLw.jpg`,import.meta.url).href;export{e as t};

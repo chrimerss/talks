@@ -5,8 +5,9 @@ Each folder is one talk; `index.html` at the root is the landing page that links
 
 There are three kinds of talk folder:
 
-- **Slidev decks** (`aih2026/`): a hosted build of a Slidev project, made with
-  `scripts/build-slidev.sh`. The source stays in `~/Documents/talk/<talk>/`.
+- **Slidev decks** (`aih2026/`, `googlex2026/`): a hosted build of a Slidev project, made with
+  `scripts/build-slidev.sh`. The source stays in `~/Documents/talk/<talk>/` (`googlex2026/` builds
+  from the Google Drive folder `My Drive/talk/GoogleX2026`).
 - **Single HTML decks** (`flood-ed/`): one self-contained file copied in as `index.html`.
 - **PowerPoint decks** (everything else): slide images in a shared viewer, with the deck's
   videos and animated GIFs playing where they sat on the slide, and the PDF for download.
@@ -62,3 +63,5 @@ git add -A && git commit -m "Update talks" && git push
 
 Each entry in `TALKS` has `status: 'draft'` or `status: 'final'`, which sets the badge on the
 landing page. Drafts are still public to anyone with the link.
+
+An optional `series: 'Modeling Series'` adds an outlined series badge next to the status badge.
