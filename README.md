@@ -5,8 +5,8 @@ Each folder is one talk; `index.html` at the root is the landing page that links
 
 There are three kinds of talk folder:
 
-- **Slidev decks** (`aih2026/`, `googlex2026/`): a hosted build of a Slidev project, made with
-  `scripts/build-slidev.sh`. The source stays in `~/Documents/talk/<talk>/` (`googlex2026/` builds
+- **Slidev decks** (`aih2026/`, `x2026/`): a hosted build of a Slidev project, made with
+  `scripts/build-slidev.sh`. The source stays in `~/Documents/talk/<talk>/` (`x2026/` builds
   from the Google Drive folder `My Drive/talk/GoogleX2026`).
 - **Single HTML decks** (`flood-ed/`): one self-contained file copied in as `index.html`.
 - **PowerPoint decks** (everything else): slide images in a shared viewer, with the deck's
